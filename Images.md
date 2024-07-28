@@ -3,3 +3,8 @@ images
 <img width="994" alt="S1" src="https://github.com/Owen771/Owen771.github.io/assets/66254587/1bd69828-2575-4b63-a56f-3a975cc33634">
 <img width="778" alt="Screenshot 2024-07-03 at 6 20 26 PM" src="https://github.com/Owen771/Owen771.github.io/assets/66254587/7d10eff0-ffe3-4e09-b9e0-cea10fe7f145">
 <img width="720" alt="Screenshot 2024-07-17 at 3 48 16 PM" src="https://github.com/user-attachments/assets/02889622-537a-4088-b270-30dd2d791de9">
+<img width="740" alt="Screenshot 2024-07-28 at 3 14 13 PM" src="https://github.com/user-attachments/assets/9497a16f-999e-4dc1-805f-072c04a7a1f1">
+<img width="684" alt="Screenshot 2024-07-28 at 3 16 13 PM" src="https://github.com/user-attachments/assets/34c0f2af-ce0f-4376-9143-0d0028db530d">
+<img width="719" alt="Screenshot 2024-07-28 at 3 17 28 PM" src="https://github.com/user-attachments/assets/331215c7-a4a6-43a7-9dfc-427ca5f7ceae">
+<img width="321" alt="Screenshot 2024-07-28 at 3 22 53 PM" src="https://github.com/user-attachments/assets/fd2e9e77-3606-46fb-9ad3-8b6f667b942e">
+<img width="975" alt="Screenshot 2024-07-28 at 3 46 40 PM" src="https://github.com/user-attachments/assets/e3e7fc37-f3bc-465f-9b98-2c6fd87006a2">

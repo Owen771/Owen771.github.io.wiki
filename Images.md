@@ -20,6 +20,7 @@ hub.com/user-attachments/assets/fd2e9e77-3606-46fb-9ad3-8b6f667b
 
 
 <img width="990" alt="Screenshot 2024-10-01 at 11 33 27 PM" src="https://github.com/user-attachments/assets/b29a49da-75ab-4041-aebb-75b19514f9a3">
+<img width="1063" alt="Screenshot 2024-10-01 at 11 39 10 PM" src="https://github.com/user-attachments/assets/f39b334f-4dc7-476d-bb48-bbebaac10261">
 
 
 ![Screenshot 2024-09-28 at 6 05 54 PM](https://github.com/user-attachments/assets/12bda9b9-0e03-4d39-b9f1-67368c89d617)
